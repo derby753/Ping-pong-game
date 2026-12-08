@@ -1,0 +1,1 @@
+This is a simple 2-player ping pong game. Use W and S to control the right side and use arrow up and arrow down to control the left side. Enjoy the game!
